@@ -2,9 +2,9 @@ This page details the steps for making a new CsvInsight release.
 
 Outline:
 
-#. Determine new version number (e.g. bump the major, minor or bugfix version)
-#. Update HISTORY.rst, include new version
-#. Update setup.py, include new version
-#. Run: `git ci AUTHORS.rst HISTORY.rst -m "preparing new release"`
-#. Run: `python setup.py sdist`
-#. Run: `twine upload sdist/*`
+1. Determine new version number (e.g. bump the major, minor or bugfix version)
+2. Update HISTORY.rst, include new version
+3. Update setup.py, include new version
+4. Run: `git ci AUTHORS.rst HISTORY.rst -m "preparing new release"`
+5. Run: `python setup.py sdist`
+6. Run: `twine upload sdist/*`
